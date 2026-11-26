@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090817">
+    <meta name="description" content="DreamBoard helps you organize your goals, track your progress and build your future.">
+
+    <title>DreamBoard — Build Your Future</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <div class="app-container">
+
+        <header class="topbar">
+
+            <a href="#home" class="brand">
+                <span class="brand-icon">✦</span>
+                <span>Dream<span class="brand-highlight">Board</span></span>
+            </a>
+
+            <nav class="main-navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#dashboard" class="nav-link">Dashboard</a>
+                <a href="#future-rooms" class="nav-link">My Rooms</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-button" id="themeToggle" type="button" aria-label="Change theme">
+                    ☼
+                </button>
+
+                <div class="profile-avatar" title="My profile">
+                    W
+                </div>
+            </div>
+
+        </header>
+
+        <main>
+
+            <section class="hero-section" id="home">
+
+                <div class="hero-content">
+
+                    <span class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        YOUR PERSONAL FUTURE PLANNER
+                    </span>
+
+                    <h1>
+                        Your dreams deserve
+                        <span class="gradient-text">a plan.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Organize your ambitions, track your progress,
+                        and turn the future you imagine into the life you build.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#dashboard" class="primary-button">
+                            Explore my dashboard
+                            <span>→</span>
+                        </a>
+
+                        <a href="#future-rooms" class="secondary-button">
+                            Discover my rooms
+                        </a>
+
+                    </div>
+
+                    <div class="hero-trust">
+                        <span class="trust-icon">✦</span>
+                        One goal at a time. One step closer.
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="visual-orbit orbit-one"></div>
+                    <div class="visual-orbit orbit-two"></div>
+
+                    <div class="hero-card">
+
+                        <div class="hero-card-top">
+                            <span class="mini-label">YOUR FUTURE</span>
+                            <span class="sparkle">✧</span>
+                        </div>
+
+                        <div class="hero-illustration">
+                            <div class="illustration-circle circle-back"></div>
+                            <div class="illustration-circle circle-front"></div>
+
+                            <div class="illustration-star star-one">✦</div>
+                            <div class="illustration-star star-two">✧</div>
+                            <div class="illustration-star star-three">✦</div>
+
+                            <div class="illustration-center">
+                                <span>✦</span>
+                            </div>
+                        </div>
+
+                        <div class="hero-card-bottom">
+                            <div>
+                                <h3>Dream big.</h3>
+                                <p>Start building today.</p>
+                            </div>
+
+                            <div class="hero-card-arrow">↗</div>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-note note-one">
+                        <span class="note-icon">✓</span>
+                        <div>
+                            <strong>Stay focused</strong>
+                            <small>Your journey matters</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-note note-two">
+                        <span class="note-icon purple-note">✦</span>
+                        <div>
+                            <strong>Keep growing</strong>
+                            <small>Every step counts</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="dashboard-section" id="dashboard">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-kicker">YOUR PERSONAL SPACE</span>
+                        <h2>My Dashboard</h2>
+                        <p>See where you are and where you are going.</p>
+                    </div>
+
+                    <div class="dashboard-date">
+                        <span class="date-icon">◷</span>
+                        <span id="currentDate">Today</span>
+                    </div>
+
+                </div>
+
+                <div class="statistics-grid">
+
+                    <article class="stat-card">
+
+                        <div class="stat-card-header">
+                            <span>Total Goals</span>
+                            <span class="stat-icon purple-icon">◎</span>
+                        </div>
+
+                        <strong class="stat-number" id="totalGoals">0</strong>
+                        <span class="stat-caption">Goals created</span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <div class="stat-card-header">
+                            <span>Completed</span>
+                            <span class="stat-icon green-icon">✓</span>
+                        </div>
+
+                        <strong class="stat-number" id="completedGoals">0</strong>
+                        <span class="stat-caption">Goals achieved</span>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <div class="stat-card-header">
+                            <span>In Progress</span>
+                            <span class="stat-icon orange-icon">↗</span>
+                        </div>
+
+                        <strong class="stat-number" id="activeGoals">0</strong>
+                        <span class="stat-caption">Goals to work on</span>
+
+                    </article>
+
+                    <article class="stat-card progress-stat-card">
+
+                        <div class="stat-card-header">
+                            <span>Overall Progress</span>
+                            <span class="stat-icon pink-icon">✦</span>
+                        </div>
+
+                        <div class="progress-stat-content">
+
+                            <strong class="stat-number" id="progressPercentage">0%</strong>
+
+                            <div class="mini-progress-track">
+                                <div class="mini-progress-fill" id="miniProgressFill"></div>
+                            </div>
+
+                        </div>
+
+                        <span class="stat-caption">Your journey so far</span>
+
+                    </article>
+
+                </div>
+
+                <div class="dashboard-main-grid">
+
+                    <section class="goals-panel">
+
+                        <div class="panel-heading">
+
+                            <div>
+                                <span class="section-kicker">MAKE IT HAPPEN</span>
+                                <h3>My Goals</h3>
+                            </div>
+
+                            <span class="goal-counter" id="goalCounter">0 goals</span>
+
+                        </div>
+
+                        <form id="goalForm" class="goal-form">
+
+                            <div class="form-main-input">
+
+                                <label for="goalInput">What do you want to achieve?</label>
+
+                                <input
+                                    type="text"
+                                    id="goalInput"
+                                    placeholder="Write your next big goal..."
+                                    maxlength="120"
+                                    required
+                                >
+
+                            </div>
+
+                            <div class="form-options">
+
+                                <div class="form-field">
+
+                                    <label for="goalCategory">Category</label>
+
+                                    <select id="goalCategory" required>
+                                        <option value="career">My Career</option>
+                                        <option value="business">My Business</option>
+                                        <option value="dreams">My Dreams</option>
+                                        <option value="growth">My Growth</option>
+                                    </select>
+
+                                </div>
+
+                                <div class="form-field">
+
+                                    <label for="goalPriority">Priority</label>
+
+                                    <select id="goalPriority">
+                                        <option value="medium">Medium</option>
+                                        <option value="high">High</option>
+                                        <option value="low">Low</option>
+                                    </select>
+
+                                </div>
+
+                                <button type="submit" class="add-goal-button">
+                                    <span>+</span>
+                                    Add Goal
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                        <div class="goal-filters">
+
+                            <button type="button" class="filter-button active" data-filter="all">
+                                All
+                            </button>
+
+                            <button type="button" class="filter-button" data-filter="active">
+                                In Progress
+                            </button>
+
+                            <button type="button" class="filter-button" data-filter="completed">
+                                Completed
+                            </button>
+
+                        </div>
+
+                        <div class="goals-list" id="goalsList">
+
+                            <div class="empty-state" id="emptyState">
+
+                                <div class="empty-state-icon">✧</div>
+
+                                <h4>Your journey starts here</h4>
+
+                                <p>
+                                    Add your first goal and take a step
+                                    towards the future you want.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                    <aside class="progress-panel">
+
+                        <div class="panel-heading">
+                            <div>
+                                <span class="section-kicker">YOUR JOURNEY</span>
+                                <h3>Progress</h3>
+                            </div>
+                        </div>
+
+                        <div class="progress-circle-container">
+
+                            <div class="progress-circle" id="progressCircle">
+
+                                <div class="progress-circle-inner">
+
+                                    <strong id="circlePercentage">0%</strong>
+                                    <span>Completed</span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="progress-message">
+                            <h4>Keep moving forward!</h4>
+                            <p>
+                                Small steps every day create
+                                extraordinary results.
+                            </p>
+                        </div>
+
+                        <div class="progress-legend">
+
+                            <div class="legend-item">
+                                <span class="legend-dot completed-dot"></span>
+                                <span>Completed</span>
+                                <strong id="legendCompleted">0</strong>
+                            </div>
+
+                            <div class="legend-item">
+                                <span class="legend-dot active-dot"></span>
+                                <span>In Progress</span>
+                                <strong id="legendActive">0</strong>
+                            </div>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </section>
+
+            <section class="future-rooms-section" id="future-rooms">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-kicker">DESIGN YOUR DESTINY</span>
+                        <h2>Enter Your Future Rooms</h2>
+                        <p>Four spaces. Four parts of the future you are building.</p>
+                    </div>
+
+                </div>
+
+                <div class="rooms-grid">
+
+                    <article class="room-card career-room">
+
+                        <div class="room-card-top">
+                            <span class="room-number">01</span>
+                            <span class="room-symbol">✧</span>
+                        </div>
+
+                        <div class="room-art career-art">
+                            <span class="art-icon">⌘</span>
+                            <span class="art-decoration decoration-one">✦</span>
+                            <span class="art-decoration decoration-two">✧</span>
+                        </div>
+
+                        <div class="room-card-content">
+
+                            <span class="room-category">PROFESSIONAL LIFE</span>
+
+                            <h3>My Career</h3>
+
+                            <p>
+                                Build your skills, plan your studies
+                                and create your professional future.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="room-button"
+                                data-room="career"
+                            >
+                                Enter Room <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <article class="room-card business-room">
+
+                        <div class="room-card-top">
+                            <span class="room-number">02</span>
+                            <span class="room-symbol">✦</span>
+                        </div>
+
+                        <div class="room-art business-art">
+                            <span class="art-icon">↗</span>
+                            <span class="art-decoration decoration-one">✦</span>
+                            <span class="art-decoration decoration-two">✧</span>
+                        </div>
+
+                        <div class="room-card-content">
+
+                            <span class="room-category">ENTREPRENEURSHIP</span>
+
+                            <h3>My Business</h3>
+
+                            <p>
+                                Turn your ideas into projects
+                                and your projects into opportunities.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="room-button"
+                                data-room="business"
+                            >
+                                Enter Room <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <article class="room-card dreams-room">
+
+                        <div class="room-card-top">
+                            <span class="room-number">03</span>
+                            <span class="room-symbol">☾</span>
+                        </div>
+
+                        <div class="room-art dreams-art">
+                            <span class="art-icon">☾</span>
+                            <span class="art-decoration decoration-one">✦</span>
+                            <span class="art-decoration decoration-two">✧</span>
+                        </div>
+
+                        <div class="room-card-content">
+
+                            <span class="room-category">PERSONAL AMBITIONS</span>
+
+                            <h3>My Dreams</h3>
+
+                            <p>
+                                Keep your biggest dreams close
+                                and make a plan to reach them.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="room-button"
+                                data-room="dreams"
+                            >
+                                Enter Room <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <article class="room-card growth-room">
+
+                        <div class="room-card-top">
+                            <span class="room-number">04</span>
+                            <span class="room-symbol">❋</span>
+                        </div>
+
+                        <div class="room-art growth-art">
+                            <span class="art-icon">❋</span>
+                            <span class="art-decoration decoration-one">✦</span>
+                            <span class="art-decoration decoration-two">✧</span>
+                        </div>
+
+                        <div class="room-card-content">
+
+                            <span class="room-category">SELF DEVELOPMENT</span>
+
+                            <h3>My Growth</h3>
+
+                            <p>
+                                Learn new things, build good habits
+                                and become your best self.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="room-button"
+                                data-room="growth"
+                            >
+                                Enter Room <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+    <!-- ANIMATED HEART SECTION -->
+<section class="heart-universe" id="heartUniverse">
+
+    <div class="heart-heading">
+        <span class="heart-label">A WORLD OF POSSIBILITIES</span>
+        <h2>Keep <span>Dreaming.</span></h2>
+        <p>Every great future begins with a dream.</p>
+    </div>
+
+    <div class="heart-scene">
+        <canvas id="heartCanvas"></canvas>
+
+        <div class="heart-platform"></div>
+        <div class="heart-platform-glow"></div>
+    </div>
+
+    <div class="heart-footer-text">
+        <span class="heart-status-dot"></span>
+        DREAM BIG. BUILD YOUR FUTURE.
+    </div>
+
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
